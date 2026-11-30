@@ -1,0 +1,23 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name       : Dhara Pandey
+Roll Number: 2601660007
+Date       : Monday 30 November 2026 09:27:59 AM IST
+
+---------- CPU INFORMATION ----------
+CPU Model :                               AMD Ryzen 5 7430U with Radeon Graphics
+CPU Cores : 4
+
+---------- MEMORY INFORMATION ----------
+Total Memory : 3.8Gi
+Used Memory  : 949Mi
+
+---------- TOP 3 PROCESSES ----------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+dhara       9974  100  0.1   9764  4596 pts/0    R+   09:27   0:00 ps aux --sort=-%cpu
+root         708  5.3  3.3 509968 132716 tty7    Ssl+ 09:11   0:53 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+dhara       1851  0.9  1.8 815604 73720 ?        Sl   09:11   0:09 /usr/bin/qterminal
+
+Report generated successfully.
+======================================

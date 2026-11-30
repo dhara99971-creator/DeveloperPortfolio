@@ -1,0 +1,80 @@
+LINUX COMMAND OUTPUTS - DEVELOPER PORTFOLIO
+
+===== ls -la ~ =====
+total 196
+drwx------ 20 dhara dhara  4096 Nov 30 09:11 .
+drwxr-xr-x  6 root  root   4096 Nov 25 13:35 ..
+-rw-r--r--  1 dhara dhara   220 Nov  3 12:04 .bash_logout
+-rw-r--r--  1 dhara dhara  5578 Nov  3 12:04 .bashrc
+-rw-r--r--  1 dhara dhara  3526 Nov  3 12:04 .bashrc.original
+drwxrwxr-x 11 dhara dhara  4096 Nov 25 13:47 .cache
+drwxr-xr-x 16 dhara dhara  4096 Nov 25 13:47 .config
+drwxrwxr-x  4 dhara dhara  4096 Nov 27 19:09 cse103_lab
+drwxr-xr-x  2 dhara dhara  4096 Nov  3 12:10 Desktop
+drwxrwxr-x  8 dhara dhara  4096 Nov 30 09:15 DeveloperPortfolio
+-rw-r--r--  1 dhara dhara    35 Nov  3 12:10 .dmrc
+drwxr-xr-x  2 dhara dhara  4096 Nov  3 12:10 Documents
+drwxr-xr-x  2 dhara dhara  4096 Nov 13 22:22 Downloads
+-rw-r--r--  1 dhara dhara 11759 Nov  3 12:04 .face
+lrwxrwxrwx  1 dhara root      5 Nov  3 12:04 .face.icon -> .face
+-rw-rw-r--  1 dhara dhara    92 Nov 27 19:08 .gitconfig
+drwx------  3 dhara dhara  4096 Nov  3 12:10 .gnupg
+-rw-------  1 dhara dhara     0 Nov  3 12:10 .ICEauthority
+drwxr-xr-x  3 dhara dhara  4096 Nov  3 12:04 .java
+drwxr-xr-x  5 dhara dhara  4096 Nov  3 12:10 .local
+drwxrwxr-x  5 dhara dhara  4096 Nov 25 13:47 .mozilla
+drwxr-xr-x  2 dhara dhara  4096 Nov  3 12:10 Music
+drwxr-xr-x  2 dhara dhara  4096 Nov 25 13:43 Pictures
+-rw-r--r--  1 dhara dhara   807 Nov  3 12:04 .profile
+drwxr-xr-x  2 dhara dhara  4096 Nov  3 12:10 Projects
+drwxr-xr-x  2 dhara dhara  4096 Nov  3 12:10 Public
+-rwxrwxr-x  1 dhara dhara   455 Nov 13 12:44 script2_loops.sh
+drwx------  3 dhara dhara  4096 Nov  3 12:10 .ssh
+-rw-r--r--  1 dhara dhara     0 Nov  3 12:11 .sudo_as_admin_successful
+drwxr-xr-x  2 dhara dhara  4096 Nov  3 12:10 Templates
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-clipboard-tty7-control.pid
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-clipboard-tty7-service.pid
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-draganddrop-tty7-control.pid
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-draganddrop-tty7-service.pid
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-hostversion-tty7-control.pid
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-seamless-tty7-control.pid
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-seamless-tty7-service.pid
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-vmsvga-session-tty7-control.pid
+-rw-r-----  1 dhara dhara     5 Nov 30 09:11 .vboxclient-vmsvga-session-tty7-service.pid
+drwxr-xr-x  2 dhara dhara  4096 Nov  3 12:10 Videos
+-rw-------  1 dhara dhara    50 Nov 30 09:11 .Xauthority
+-rw-------  1 dhara dhara  4413 Nov 30 09:11 .xsession-errors
+-rw-------  1 dhara dhara  5572 Nov 28 16:45 .xsession-errors.old
+-rw-r--r--  1 dhara dhara   336 Nov  3 12:04 .zprofile
+-rw-------  1 dhara dhara     0 Nov 25 13:46 .zsh_history
+-rw-r--r--  1 dhara dhara 10882 Nov  3 12:04 .zshrc
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.4  26844 17088 ?        Ss   09:11   0:02 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    09:11   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    09:11   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   09:11   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   09:11   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   09:11   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   09:11   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   09:11   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   09:11   0:00 [kworker/0:0H-kblockd]
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+udev            1.9G     0  1.9G   0% /dev
+tmpfs           390M  1.1M  389M   1% /run
+/dev/sda2        55G   16G   37G  30% /
+tmpfs           2.0G  4.0K  2.0G   1% /dev/shm
+efivarfs        256K   70K  182K  28% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.0G  184K  2.0G   1% /tmp
+/dev/sda1       975M  320K  974M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           390M  108K  390M   1% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       947Mi       2.3Gi        15Mi       777Mi       2.9Gi
+Swap:          3.1Gi          0B       3.1Gi

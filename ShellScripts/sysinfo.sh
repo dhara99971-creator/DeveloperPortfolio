@@ -11,7 +11,7 @@ echo "       SYSTEM INFORMATION REPORT"
 echo "======================================"
 
 echo "Name       : Dhara Pandey"
-echo "Roll Number: $ROLL_NO"
+echo "Roll Number: 2601660007"
 echo "Date       : $(date)"
 
 echo ""
